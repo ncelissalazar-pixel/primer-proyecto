@@ -5,7 +5,7 @@ Catálogo digital interactivo para una pizzería ficticia de Huánuco, Perú. Pe
 
 > **Proyecto de demostración.** Los productos, precios, descripciones y el número de WhatsApp son ficticios y se usan solo con fines ilustrativos. ORSO Pizzería es una marca de ejemplo.
 
-**Demo en vivo:** https://TU-USUARIO.github.io/orso-pizzeria/
+**Demo en vivo:** https://ncelissalazar-pixel.github.io/primer-proyecto/
 
 ## Funcionalidades
 
